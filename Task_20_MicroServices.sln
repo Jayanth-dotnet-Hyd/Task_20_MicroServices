@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroService", "ProductMicroService\ProductMicroService.csproj", "{2437E042-D79F-46BE-AA86-BC2C212801DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderMicroService", "OrderMicroService\OrderMicroService.csproj", "{436F5118-5EEE-40A2-AA98-70F3D17E44AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2437E042-D79F-46BE-AA86-BC2C212801DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2437E042-D79F-46BE-AA86-BC2C212801DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2437E042-D79F-46BE-AA86-BC2C212801DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2437E042-D79F-46BE-AA86-BC2C212801DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{436F5118-5EEE-40A2-AA98-70F3D17E44AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{436F5118-5EEE-40A2-AA98-70F3D17E44AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{436F5118-5EEE-40A2-AA98-70F3D17E44AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{436F5118-5EEE-40A2-AA98-70F3D17E44AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFFE82FD-B304-4C03-804B-1A15EE86ED0C}
+	EndGlobalSection
+EndGlobal
